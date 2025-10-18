@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,body,#root{height:100%}
+.badge{ @apply inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs bg-white/80 backdrop-blur; }
+.card{ @apply rounded-2xl border bg-white shadow-soft; }
+.btn{ @apply inline-flex items-center justify-center rounded-xl px-4 py-2 transition; }
+.btn-primary{ @apply btn bg-schafferle-earth text-white hover:opacity-90; }
+.btn-ghost{ @apply btn border border-schafferle-forest text-schafferle-forest bg-white hover:bg-schafferle-cream; }
+.btn-chip{ @apply inline-flex items-center gap-2 rounded-full border px-3 py-1 text-sm hover:bg-schafferle-cream; }
+.header{ @apply bg-white/90 backdrop-blur border-b sticky top-0 z-10; }
